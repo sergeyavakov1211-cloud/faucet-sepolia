@@ -1,0 +1,8 @@
+curl_cffi==0.7.4
+aiohttp[speedups]==3.10.10
+aiohttp-socks==0.10.1
+python-dotenv==1.0.1
+eth-utils>=5.0.0
+loguru==0.7.2
+certifi>=2024.8.30
+argon2-cffi>=23.1.0
